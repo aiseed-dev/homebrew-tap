@@ -1,6 +1,6 @@
 cask "aiseed-office" do
-  version "0.1.0-alpha.23"
-  sha256 "5c8674be5d584c77cbfe42df73b5eb53cf721cb4497b4f050c61a6866c6516e3"
+  version "0.1.0-alpha.24"
+  sha256 "874c8b20e4c80fe42160b6674630df64e178f0df125e099b7f6ad78bff4caec9"
 
   url "https://github.com/aiseed-dev/office/releases/download/app-v#{version}/aiseed-office-#{version}-macos-arm64.dmg"
   name "aiseed office"
