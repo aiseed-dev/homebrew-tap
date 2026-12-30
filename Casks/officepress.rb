@@ -1,6 +1,6 @@
 cask "officepress" do
-  version "0.1.0a2"
-  sha256 "b77596ed1ee9bd98bf4c2967e47c330f182d5365d012da77e282afaa4e8ebd2a"
+  version "0.1.0a3"
+  sha256 "46426e49dde871d31fc23e06b981f672a9f82a8803d2fd8031b260b1d7acf111"
 
   url "https://github.com/aiseed-dev/office/releases/download/officepress-v#{version}/OfficePress-#{version}-macos-arm64.dmg"
   name "OfficePress"
